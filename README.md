@@ -9,9 +9,11 @@ A console-based Campus Club Manager written in Java using Object-Oriented Progra
 
 ## How to run
 1. Clone this repository:
-```bash
+
 git clone [https://github.com/SUMITGUPTA50/AscentLabs_Java_Task3.git](https://github.com/SUMITGUPTA50/AscentLabs_Java_Task3.git)
 cd AscentLabs_Java_Task3
+
+##output
 
 --- Campus Club Manager ---
 1. Show all members summary
